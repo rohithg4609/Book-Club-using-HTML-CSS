@@ -1,0 +1,642 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*
+{
+    margin: 0%;
+    padding: 0%;
+}
+body
+{
+    font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.con1
+{
+    height: 4rem;
+    width: 71.5rem;
+    display: flex;
+    align-items: center;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    padding-left: 120px;
+    background-color: rgba(255, 227, 193, 0.406);
+}
+.con1>i{
+    font-size: 2rem;
+}
+.sub1>p{
+    font-size: 20px;
+    font-weight: 600;
+}
+.con2
+{
+    height: 40rem;
+    width: 100%;
+    /* background-color: aliceblue; */
+    display: flex;
+    background-color: rgba(255, 227, 193, 0.406);
+
+}
+.sub4
+{
+    padding: 70px;
+    padding-left: 30px;
+}
+.sub4>img{
+    width: 30rem;
+    height: 32rem;
+    border-radius: 15px;
+}
+.sub2{
+    width: 50%;
+    padding: 60px 30px 40px 90px;
+}
+.sub2>h1{
+    font-size: 4rem;
+    line-height: 70px;
+    font-weight: 600;
+    word-spacing: 30px;
+}
+.sub2>p
+{
+    font-size: 18px;
+    padding-top: 20px;
+    color: grey;
+}
+.b1
+{
+    height: 3.5rem;
+    width: 400px;
+    border: 3px solid black;
+    font-weight: 700;
+    font-size: 18px;
+    border-radius: 10px;
+    margin-top: 30px;
+  background-color: rgba(255, 227, 193, 0.406);
+
+}
+.ext1
+{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.ext2
+{
+    padding-top: 15px;
+}
+.ext2>p
+{
+    color: rgb(84, 84, 84);
+}
+.sub3
+{
+    display: flex;
+    margin-top: 20px;
+}
+.subs1>img
+{
+    height: 2.5rem;
+    width: 2.5rem;;
+    border-radius: 50%;
+    border: 1px solid white;
+}
+.subs2>img
+{
+    height: 2.5rem;
+    width: 2.5rem;;
+    border-radius: 50%;
+    border: 1px solid white;
+}
+.subs3>img
+{
+    height: 2.5rem;
+    width: 2.5rem;;
+    border-radius: 50%;
+    border: 1px solid white;
+    
+}
+.con3
+{
+    height: 40rem;
+    width: 100%;
+    display: flex;
+    align-items: start;
+    padding-top: 60px;
+    line-height: 50px;
+}
+.sub5
+{
+    padding-top: 11rem;
+    padding-right: 4rem;
+}
+.sub6>img
+{
+    height: 30rem;
+    width: 32rem;
+    margin: 80px;
+    border-radius: 10px;
+}
+.sub5>h1
+{
+    padding-bottom: 20px;
+}
+.s1{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+    font-size: 20px;
+    padding-top: 10px;
+    line-height: 30px;
+    padding-right: 40px;
+    color: grey;
+    font-weight: 400;
+}
+.s1>i{
+    font-size: 30px;
+    color: rgb(112, 109, 109);
+    font-weight: 400;
+}
+.s1>i:nth-child(3){
+    padding-right: 20px;
+}
+.con4
+{
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.sub7
+{
+    padding: 40px;
+    padding-left: 100px;
+    width: 50%;
+}
+.sub7>h1>span{
+    overflow: hidden;
+
+}
+.sub8
+{
+    width: 50%;
+}
+.sub8>img
+{
+    height: 30rem;
+    width: 30rem;
+    margin: 50px;
+    margin-top: 0px;
+    margin-left: 0px;
+    border-radius: 10px;
+}
+.sub7>h1
+{
+    font-size: 3rem;
+    word-spacing: 20px;
+    font-weight: 550;
+    line-height: 66px;
+    margin-bottom: 30px;
+}
+.sub7>p
+{
+    color: grey;
+    font-size: large;
+
+}
+.sub7>p>span{
+    color: rgb(67, 67, 67);
+    font-weight: 550;
+}
+.ext3>i{
+    position: absolute;
+    border-radius: 50%;
+    padding: 9px;
+    padding: 12px 10px;
+    font-size: x-large;
+    color: white;
+    background-color: black;
+    left: 40rem;
+    bottom: 65px;
+}
+.ext4>i{
+    position: absolute;
+    border-radius: 50%;
+    padding: 12px;
+    padding: 14px 12px;
+    font-size: xx-large;
+    color: white;
+    background-color: rgb(3, 107, 197);
+    left: 41rem;
+    bottom: 130px;
+}
+.ext5>i{
+    position: absolute;
+    border-radius: 50%;
+    padding: 12px;
+    padding: 12px 10px;
+    font-size: large;
+    color: white;
+    background-color: rgb(0, 195, 255);
+    left: 44rem;
+    bottom: 80px;
+}
+.sub7>img
+{
+    position: absolute;
+    width: 7rem;
+    height: 4rem;
+    transform: rotate(6deg);
+    bottom: 17rem;
+    left: 15.5rem;
+}
+.con5
+{
+    display: flex;
+    justify-content: center;
+    margin: 90px 110px;
+}
+.sub9
+{
+    width: 65rem;
+    height: 28rem;
+    border-radius: 20px;
+    position: relative;
+     background-image: linear-gradient(160deg,rgb(255, 241, 216),rgb(243, 244, 255));
+
+        
+}
+.sub9>h1:nth-child(1){
+    padding-top: 80px;
+
+}
+.sub9>h1{
+    font-size: 3rem;
+    font-weight: 500;
+    gap: 40px;
+    line-height: 60px;
+    text-align: center;
+}
+.subs10{
+    display: flex;
+    margin: 30px;
+}
+.subs5
+{
+    margin: 20px;
+}
+.subs5>i
+{
+    border: 3px solid black;
+    border-radius: 3px;
+    padding: 8px;
+    margin-bottom: 20px;
+}
+.subs5>p
+{
+    font-size:20px ;
+    line-height: 25px;
+}
+
+.ext11>img:nth-child(1){
+    position: absolute;
+    height: 6rem;
+    width: 6rem;
+    left: 16rem;
+    top: 144rem;
+}
+.ext11>img:nth-child(2){
+    position: absolute;
+    height: 6rem;
+    width: 6rem;
+    left: 32rem;
+    top: 144rem;
+}
+.ext11>img:nth-child(3){
+    position: absolute;
+    height: 6rem;
+    width: 6rem;
+    left: 47rem;
+    top: 144rem;
+}
+.con6
+{
+    width: 100%;
+    text-align: center;
+    padding-bottom: 70px;
+    height: 30rem;
+}
+.con6>h1{
+    font-size: 3rem;
+    font-weight: 500;
+    margin-bottom: 60px;
+
+}
+.card1>p>span
+{
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: black;
+    
+}
+.card1>p{
+    color: gray;
+    margin-top: 10px;
+
+}
+.sub11
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.checklist {
+  list-style: none;
+  padding-left: 0;
+}
+.checklist li::before {
+  content: '\2713'; /* Unicode for checkmark */
+  color: black;     /* Change tick color */
+  font-weight: 600;
+  margin-right: 8px; /* Space between tick and text */
+}
+.card1
+{
+     border: 2px solid rgb(232, 232, 232);
+     border-radius: 10px;
+     height: 17.5rem;
+     width: 13rem;
+     text-align: start;
+     padding: 20px;
+     /* line-height: 40px; */
+
+}
+.temp1{
+    height: 2px;
+    width: 210px;
+    background-color: rgb(196, 192, 192);
+    margin-top: 20px;
+}
+ul
+{
+    padding-top: 20px;
+}
+li
+{
+    color: gray;
+    line-height: 20px;
+    /* padding-top: 30px; */
+    line-height: 30px;
+}
+.b3{
+    height: 3rem;
+    width: 13rem;
+    margin-top: 20px;
+    border: 3px solid black;
+    font-weight: 700;
+    font-size: 18px;
+    border-radius: 5px;
+    margin-top: 30px;
+  background-color: rgba(255, 227, 193, 0.406);
+}
+.card2
+{
+     border: 2px solid rgb(232, 232, 232);
+     border-radius: 10px;
+     height: 20em;
+     width: 16.5rem;
+     text-align: start;
+     padding: 20px;
+     line-height: 40px;
+     background-image: linear-gradient(160deg,rgb(255, 237, 203),rgb(220, 223, 255));
+}
+.card2>h2
+{
+    margin-top:10px ;
+}
+.card3
+{
+     border: 2px solid rgb(232, 232, 232);
+     border-radius: 10px;
+     height: 17.5rem;
+     width: 13rem;
+     text-align: start;
+     padding: 20px;
+     line-height: 40px;
+
+}
+.card2>p>span
+{
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: black;
+    margin-top: 10px;
+
+}
+.card2>p{
+    color: gray;
+    padding-top: 15px;
+    
+}
+.card2>ul
+{
+    margin-top: 10px;
+}
+.card2>ul>li
+{
+    line-height: 30px;
+}
+.b2{
+    height: 3.5rem;
+    width: 16.75rem;
+    margin-top: 20px;
+    border: 3px solid black;
+    font-weight: 700;
+    font-size: 18px;
+    border-radius: 5px;
+    margin-top: 30px;
+  background-color: rgba(255, 227, 193, 0.406);
+  
+}
+.card3>p
+{
+    font-size: 2rem;
+    font-weight: 600;
+    color: black;
+    margin-top: 10px;
+}
+.box2{
+    height: 2px;
+    width: 258px;
+    background-color: rgb(196, 192, 192);
+    margin-top: 20px;
+}
+.box3{
+    height: 2px;
+    width: 225px;
+    background-color: rgb(196, 192, 192);
+    margin-top: 20px;
+}
+.b4{
+      height: 3rem;
+    width: 13rem;
+    margin-top: 20px;
+    border: 3px solid black;
+    font-weight: 700;
+    font-size: 18px;
+    border-radius: 5px;
+    margin-top: 30px;
+  background-color: rgba(255, 227, 193, 0.406);
+  margin-top: 40px;
+}
+.con7
+{
+    width: 100%;
+    height: 30rem;
+    margin-top: 70px;
+    text-align: center;
+}
+.sub12
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: rgb(255, 191, 0);
+}
+.sub13>p
+{
+    font-size: 3rem;
+    width: 60rem;
+    padding-left: 10rem;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    line-height: 50px;
+    /* text-align: center; */
+}
+.con7>span{
+    color: grey;
+    font-size: 20px;
+    /* margin-top: 3rem; */
+}
+.con8
+{
+    height: 32rem;
+    width: 100%;
+    background-color: rgb(1, 32, 39);
+    color: white;
+    text-align: center;
+    position: relative;
+}
+.con8>h1
+{
+    padding-top: 70px;
+    font-size: 3.5rem;
+    font-weight: 500;
+    width: 50rem;
+    padding-left: 15rem;
+    line-height: 60px;
+}
+.b5{
+    margin-top: 40px;
+    height: 4rem;
+    width: 22rem;
+    color: white;
+    background-color: rgb(1, 32, 39);
+    border: 3px solid white;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 5px;
+
+}
+.b5>i
+{
+    padding-left: 30px;
+}
+.sub13
+{
+    text-align: center;
+    gap: 20px;
+    padding-top: 30px;
+
+}
+.subs14
+{
+    display: flex;
+}
+.exts1>img{
+    height: 2rem;
+    width: 2rem;
+    border: 2px solid white;
+    border-radius: 50%;
+}
+.exts2>img{
+    height: 2rem;
+    width: 2rem;
+    border-radius: 50%;
+    border: 2px solid white;
+
+}
+.exts3>img{
+    height: 2rem;
+    width: 2rem;
+    border-radius: 50%;
+    border: 2px solid white;
+
+}
+.subs13
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 30px;
+}
+.subs15
+{
+    text-align: start;
+}
+.sub16
+{
+ display: flex;
+    justify-content: start;
+    align-items: center;  
+    margin-bottom: 7px; 
+    color: rgb(255, 136, 0);
+    gap: 15px;
+    font-size: 15px;
+}
+.sub17
+{
+    font-size: 17px;
+}
+.sub21
+{
+    position: absolute;
+     height: 2px;
+     bottom: 4rem;
+     left: 4rem;
+     width: 70rem;
+     /* margin-top: 2rem; */
+     /* margin-right: 10rem; */
+    background-color: rgb(32, 47, 50);
+
+}
+.sub22
+{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 4rem;
+    margin-top: 5.5rem;
+}
+.subs22
+{
+    font-size: 1.5rem;
+    letter-spacing: 10px;
+}
+
+
+
+
+
